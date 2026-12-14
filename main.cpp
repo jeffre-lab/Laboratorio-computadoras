@@ -1,4 +1,4 @@
-```cpp
+
 #include <cstdlib>
 #include <iostream>
 #include <string>
@@ -195,4 +195,3 @@ int main() {
     } while (opcion != 0);
     return 0;
 }
-```
