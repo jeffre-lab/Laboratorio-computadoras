@@ -29,5 +29,6 @@ g++ -std=c++11 main.cpp -o laboratorio
 ```
 
 ## Capturas de pantalla
+![Registro de equipos](registro.png)
 
-Registro de equipos Menú y operaciones
+![Menú y operaciones](operaciones.png)
